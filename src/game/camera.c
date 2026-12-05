@@ -1405,13 +1405,11 @@ s32 update_boss_fight_camera(struct Camera *c, Vec3f focus, Vec3f pos) {
     // Get boss's position and whether Mario is holding it.
     if ((o = gSecondCameraFocus) != NULL) {
         object_pos_to_vec3f(secondFocus, o);
-        heldState = o->oHeldState;
     } else {
         // If no boss is there, just rotate around the area's center point.
         secondFocus[0] = c->areaCenX;
         secondFocus[1] = sMarioCamState->pos[1];
         secondFocus[2] = c->areaCenZ;
-        heldState = 0;
     }
 
     focusDistance = calc_abs_dist(sMarioCamState->pos, secondFocus) * 1.5f;
