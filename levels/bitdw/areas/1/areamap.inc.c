@@ -3,5 +3,5 @@ struct AreaMapData bitdw_areamap = {
 	/* Texture Bottom */ bitdw_texture_areamap_bottom,
     /* Arrow X */      1.0f,
     /* Arrow Y */      1.0f,
-	/* Size */         0.8f,
+	/* Size */         1.0f,
 };
