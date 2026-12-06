@@ -17,9 +17,9 @@
 #define UNUSED_STACKSIZE 0x1400
 
 // What's the point of having a border?
-#define BORDER_HEIGHT 0
+#define BORDER_HEIGHT 2
 
-// Default is power build, uncomment to build pow
+// Default is power build
 // #define POWBUILD
 
 // Debug Build

@@ -3,33 +3,33 @@
 							                                     (dosun.n2u) 							    
 ****************************************************************************************************/
 
-// the 1.4 DOSUN_SCALE is disabled as it makes the thwomp's collision way too large compared to the demo
+#define	DOSUN_SCALE		1
 
 /* back wall mode */
-short dosun_info[] = {
+extern short dosun_info[] = {
 /*------------------VertexData ---------------------------*/
 
 	BGCHECKCODE_POINT, 20,
-	  157,  252,  -78,
-	   93,  330,    0,
-	  157,  252,   79,
-	  106,  252, -156,
-	  -92,  330,    0,
-	    0,  302,  102,
-	  106,  252,  157,
-	    0,  302, -101,
-	 -156,  252,   79,
-	 -156,  252,  -78,
-	 -105,  252, -156,
-	 -105,  252,  157,
-	  106,    0, -256,
-	 -105,    0, -256,
-	 -156,    0, -278,
-	 -105,    0,  157,
-	  106,    0,  157,
-	  157,    0,   79,
-	 -156,    0,   79,
-	  157,    0, -278,
+	  157*DOSUN_SCALE,  252*DOSUN_SCALE,  -78*DOSUN_SCALE,
+	   93*DOSUN_SCALE,  330*DOSUN_SCALE,    0*DOSUN_SCALE,
+	  157*DOSUN_SCALE,  252*DOSUN_SCALE,   79*DOSUN_SCALE,
+	  106*DOSUN_SCALE,  252*DOSUN_SCALE, -156*DOSUN_SCALE,
+	  -92*DOSUN_SCALE,  330*DOSUN_SCALE,    0*DOSUN_SCALE,
+	    0*DOSUN_SCALE,  302*DOSUN_SCALE,  102*DOSUN_SCALE,
+	  106*DOSUN_SCALE,  252*DOSUN_SCALE,  157*DOSUN_SCALE,
+	    0*DOSUN_SCALE,  302*DOSUN_SCALE, -101*DOSUN_SCALE,
+	 -156*DOSUN_SCALE,  252*DOSUN_SCALE,   79*DOSUN_SCALE,
+	 -156*DOSUN_SCALE,  252*DOSUN_SCALE,  -78*DOSUN_SCALE,
+	 -105*DOSUN_SCALE,  252*DOSUN_SCALE, -156*DOSUN_SCALE,
+	 -105*DOSUN_SCALE,  252*DOSUN_SCALE,  157*DOSUN_SCALE,
+	  106*DOSUN_SCALE,    0*DOSUN_SCALE, -256*DOSUN_SCALE,
+	 -105*DOSUN_SCALE,    0*DOSUN_SCALE, -256*DOSUN_SCALE,
+	 -156*DOSUN_SCALE,    0*DOSUN_SCALE, -278*DOSUN_SCALE,
+	 -105*DOSUN_SCALE,    0*DOSUN_SCALE,  157*DOSUN_SCALE,
+	  106*DOSUN_SCALE,    0*DOSUN_SCALE,  157*DOSUN_SCALE,
+	  157*DOSUN_SCALE,    0*DOSUN_SCALE,   79*DOSUN_SCALE,
+	 -156*DOSUN_SCALE,    0*DOSUN_SCALE,   79*DOSUN_SCALE,
+	  157*DOSUN_SCALE,    0*DOSUN_SCALE, -278*DOSUN_SCALE,
 
 /*--------------------- BG Face Data ---------------------------*/
 
@@ -80,30 +80,30 @@ short dosun_info[] = {
 
 
 /* right & back wall mode */
-short dosun_info2[] = { // dosun_info2 is a copy of the 1st here because the original version of dosun_info2 is really messed up
+extern short dosun_info2[] = {
 /*------------------VertexData ---------------------------*/
 
 	BGCHECKCODE_POINT, 20,
-	  157,  252,  -78,
-	   93,  330,    0,
-	  157,  252,   79,
-	  106,  252, -156,
-	  -92,  330,    0,
-	    0,  302,  102,
-	  106,  252,  157,
-	    0,  302, -101,
-	 -156,  252,   79,
-	 -156,  252,  -78,
-	 -105,  252, -156,
-	 -105,  252,  157,
-	  106,    0, -256,
-	 -105,    0, -256,
-	 -156,    0, -278,
-	 -105,    0,  157,
-	  106,    0,  157,
-	  157,    0,   79,
-	 -156,    0,   79,
-	  157,    0, -278,
+	  157*DOSUN_SCALE,  252*DOSUN_SCALE,  -78*DOSUN_SCALE,
+	   93*DOSUN_SCALE,  330*DOSUN_SCALE,    0*DOSUN_SCALE,
+	  157*DOSUN_SCALE,  252*DOSUN_SCALE,   79*DOSUN_SCALE,
+	  106*DOSUN_SCALE,  252*DOSUN_SCALE, -156*DOSUN_SCALE,
+	  -92*DOSUN_SCALE,  330*DOSUN_SCALE,    0*DOSUN_SCALE,
+	    0*DOSUN_SCALE,  302*DOSUN_SCALE,  102*DOSUN_SCALE,
+	  106*DOSUN_SCALE,  252*DOSUN_SCALE,  157*DOSUN_SCALE,
+	    0*DOSUN_SCALE,  302*DOSUN_SCALE, -101*DOSUN_SCALE,
+	 -156*DOSUN_SCALE,  252*DOSUN_SCALE,   79*DOSUN_SCALE,
+	 -156*DOSUN_SCALE,  252*DOSUN_SCALE,  -78*DOSUN_SCALE,
+	 -105*DOSUN_SCALE,  252*DOSUN_SCALE, -156*DOSUN_SCALE,
+	 -105*DOSUN_SCALE,  252*DOSUN_SCALE,  157*DOSUN_SCALE,
+	  256*DOSUN_SCALE,    0*DOSUN_SCALE, -156*DOSUN_SCALE,
+	 -105*DOSUN_SCALE,    0*DOSUN_SCALE, -156*DOSUN_SCALE,
+	 -156*DOSUN_SCALE,    0*DOSUN_SCALE,  -78*DOSUN_SCALE,
+	 -105*DOSUN_SCALE,    0*DOSUN_SCALE,  257*DOSUN_SCALE,
+	  256*DOSUN_SCALE,    0*DOSUN_SCALE,  257*DOSUN_SCALE,
+	  257*DOSUN_SCALE,    0*DOSUN_SCALE,   79*DOSUN_SCALE,
+	 -156*DOSUN_SCALE,    0*DOSUN_SCALE,   79*DOSUN_SCALE,
+	  257*DOSUN_SCALE,    0*DOSUN_SCALE,  -78*DOSUN_SCALE,
 
 /*--------------------- BG Face Data ---------------------------*/
 
