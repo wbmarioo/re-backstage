@@ -31,10 +31,14 @@ void bhv_beta_fish_splash_spawner_loop(void) { // s_funsui_main (modified)
                             obj = spawn_object(o, MODEL_BUB, bhvWaterDroplet);
                             obj_init_animation_with_sound(obj, bub_seg6_anims_06012354, 0);
                         } else {
+                            #ifdef POWBUILD
                             obj = spawn_object(o, MODEL_WHITE_PARTICLE_SMALL, bhvWaterDroplet);
                             scale = random_float() * 1.0f + 0.5f;
                             obj_scale_xyz(obj, scale, scale, scale);
                             obj_set_billboard(obj);
+                            #else
+                            continue;
+                            #endif
                         }
 
                         obj->oMoveAngleYaw = random_u16();
@@ -121,12 +125,14 @@ void bhv_water_droplet_loop(void) { // s_smalldrop_main
     // Check if fallen back into the water
     if (o->oVelY < 0.0f) {
         if (waterLevel > o->oPosY) {
+            #ifdef POWBUILD
             // Create the smaller splash
             obj = spawn_object_at_origin(o, 0, MODEL_SMALL_WATER_SPLASH, bhvWaterDropletSplash);
             obj->oPosX = o->oPosX;
             obj->oPosY = waterLevel + 5;
             obj->oPosZ = o->oPosZ;
             obj_mark_for_deletion(o);
+            #endif
         } else if (o->oTimer > 60) {
             obj_mark_for_deletion(o);
         }
